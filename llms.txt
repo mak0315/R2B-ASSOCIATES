@@ -1,0 +1,18 @@
+# R2B Associates
+
+> Property sale and purchase in Rawalpindi and Islamabad, Pakistan. Contact: Raja Bilaal Mehmood, 0333-8130903 (phone and WhatsApp).
+
+## Pages
+
+- [Home](https://YOUR-DOMAIN.com/)
+- [Services](https://YOUR-DOMAIN.com/services.html)
+- [Islamabad](https://YOUR-DOMAIN.com/islamabad.html)
+- [Rawalpindi](https://YOUR-DOMAIN.com/rawalpindi.html)
+- [Buyer guide](https://YOUR-DOMAIN.com/guide.html)
+- [Calculators](https://YOUR-DOMAIN.com/calculators.html)
+- [Contact](https://YOUR-DOMAIN.com/contact.html)
+- [Full text](https://YOUR-DOMAIN.com/llms-full.txt)
+
+## Notes
+
+Ask the business directly for current prices and availability.
