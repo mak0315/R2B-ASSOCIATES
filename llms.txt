@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # R2B Associates
 
 > Property sale and purchase in Rawalpindi and Islamabad, Pakistan. Contact: Raja Bilaal Mehmood, 0333-8130903 (phone and WhatsApp).
@@ -16,3 +17,51 @@
 ## Notes
 
 Ask the business directly for current prices and availability.
+=======
+<!doctype html>
+<html lang="en-PK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Property for Sale & Purchase in Islamabad | R2B Associates</title>
+<meta name="description" content="Buy or sell plots, houses, apartments and commercial property in Islamabad. Contact R2B Associates on 0333-8130903.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://YOUR-DOMAIN.com/islamabad.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="R2B Associates">
+<meta property="og:title" content="Property for Sale & Purchase in Islamabad | R2B Associates">
+<meta property="og:description" content="Buy or sell plots, houses, apartments and commercial property in Islamabad. Contact R2B Associates on 0333-8130903.">
+<meta property="og:url" content="https://YOUR-DOMAIN.com/islamabad.html">
+<meta property="og:image" content="https://YOUR-DOMAIN.com/assets/og-image.png">
+<meta property="og:locale" content="en_PK">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="geo.region" content="PK">
+<meta name="theme-color" content="#0f3d33">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "RealEstateAgent", "@id": "https://YOUR-DOMAIN.com/#business", "name": "R2B Associates", "url": "https://YOUR-DOMAIN.com/", "telephone": "+923338130903", "image": "https://YOUR-DOMAIN.com/assets/og-image.png", "description": "Property sale and purchase in Rawalpindi and Islamabad.", "areaServed": [{"@type": "City", "name": "Islamabad"}, {"@type": "City", "name": "Rawalpindi"}], "employee": {"@type": "Person", "name": "Raja Bilaal Mehmood", "worksFor": {"@id": "https://YOUR-DOMAIN.com/#business"}}, "contactPoint": {"@type": "ContactPoint", "telephone": "+923338130903", "contactType": "sales", "areaServed": "PK", "availableLanguage": ["en", "ur"]}, "knowsAbout": ["Property sale", "Property purchase", "Residential plots", "Houses", "Apartments", "Commercial property"]}, {"@type": "WebPage", "@id": "https://YOUR-DOMAIN.com/islamabad.html#page", "url": "https://YOUR-DOMAIN.com/islamabad.html", "name": "Property for Sale & Purchase in Islamabad | R2B Associates", "description": "Buy or sell plots, houses, apartments and commercial property in Islamabad. Contact R2B Associates on 0333-8130903.", "about": {"@id": "https://YOUR-DOMAIN.com/#business"}, "inLanguage": "en-PK", "dateModified": "2026-12-27"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which authority should I check for property in Islamabad?", "acceptedAnswer": {"@type": "Answer", "text": "Start with the Capital Development Authority (CDA), and also confirm records with the housing society where the property is located."}}, {"@type": "Question", "name": "How do I enquire about property in Islamabad?", "acceptedAnswer": {"@type": "Answer", "text": "Call or WhatsApp Raja Bilaal Mehmood of R2B Associates on 0333-8130903 with the area, size and budget you have in mind."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://YOUR-DOMAIN.com/"}, {"@type": "ListItem", "position": 2, "name": "Islamabad", "item": "https://YOUR-DOMAIN.com/islamabad.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="logo" href="index.html"><b>R2B</b><span>Associates</span></a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="services.html">Services</a><a href="islamabad.html" aria-current=page>Islamabad</a><a href="rawalpindi.html">Rawalpindi</a><a href="guide.html">Buyer guide</a><a href="calculators.html">Calculators</a><a href="contact.html">Contact</a></nav>
+<button id="find" aria-label="Search this website">Search</button>
+</div></header>
+<dialog id="search" aria-label="Search"><div class="sh"><input id="q" type="search" placeholder="Try: transfer, plot, marla, DHA" aria-label="Search the site"><button id="close">Close</button></div><ul id="results" aria-live="polite"></ul></dialog>
+<main id="main">
+<section class="top"><div class="wrap"><h1>Property in Islamabad</h1><p class="lead">Buying and selling plots, houses, apartments and commercial property in Islamabad.</p></div></section><section class=""><div class="wrap"><h2>Areas people ask about</h2><div class="grid"><article class="card" data-s><h3>CDA sectors</h3><p>Planned sectors such as the F, G, E, I and D series.</p><a href="https://wa.me/923338130903?text=I%20want%20to%20ask%20about%20property%20in%20CDA%20sectors%2C%20Islamabad.">Ask on WhatsApp</a></article><article class="card" data-s><h3>DHA Islamabad</h3><p>Phases of the Defence Housing Authority on the Islamabad side.</p><a href="https://wa.me/923338130903?text=I%20want%20to%20ask%20about%20property%20in%20DHA%20Islamabad%2C%20Islamabad.">Ask on WhatsApp</a></article><article class="card" data-s><h3>Bahria Enclave</h3><p>A gated community on the Park Road side.</p><a href="https://wa.me/923338130903?text=I%20want%20to%20ask%20about%20property%20in%20Bahria%20Enclave%2C%20Islamabad.">Ask on WhatsApp</a></article><article class="card" data-s><h3>B-17 and Multi Gardens</h3><p>A housing area towards the western edge of the capital.</p><a href="https://wa.me/923338130903?text=I%20want%20to%20ask%20about%20property%20in%20B-17%20and%20Multi%20Gardens%2C%20Islamabad.">Ask on WhatsApp</a></article><article class="card" data-s><h3>Gulberg Greens</h3><p>Farmhouses, plots and apartments near the Islamabad Expressway.</p><a href="https://wa.me/923338130903?text=I%20want%20to%20ask%20about%20property%20in%20Gulberg%20Greens%2C%20Islamabad.">Ask on WhatsApp</a></article></div><p class="small">Ask us about current availability in any area. A listing of an area here does not mean we have a property in it today.</p></div></section><section class="alt"><div class="wrap"><h2>Before you pay</h2><p>Private schemes in Islamabad Capital Territory need CDA approval. Check the CDA list before paying any booking amount.</p><p><a href="guide.html">Read the buyer checklist</a></p></div></section><section class=""><div class="wrap"><h2>Questions</h2><div class="faq"><details data-s><summary>Which authority should I check for property in Islamabad?</summary><p>Start with the Capital Development Authority (CDA), and also confirm records with the housing society where the property is located.</p></details><details data-s><summary>How do I enquire about property in Islamabad?</summary><p>Call or WhatsApp Raja Bilaal Mehmood of R2B Associates on 0333-8130903 with the area, size and budget you have in mind.</p></details></div></div></section>
+<section class="cta"><div class="wrap"><h2>Buying or selling? Talk to Raja Bilaal Mehmood.</h2><p>Tell us the area, size and budget, or the property you want to sell.</p>
+<p><a class="btn brass" href="https://wa.me/923338130903?text=Assalam%20o%20Alaikum%2C%20I%20want%20to%20ask%20about%20property%20in%20Rawalpindi%20/%20Islamabad.">WhatsApp us</a> <a class="btn line" href="tel:+923338130903">Call 0333-8130903</a></p></div></section>
+</main>
+<footer><div class="wrap cols">
+<div><strong>R2B Associates</strong><p>Property sale and purchase in Rawalpindi and Islamabad.<br>Raja Bilaal Mehmood<br><a href="tel:+923338130903">0333-8130903</a></p></div>
+<nav aria-label="Footer"><a href="index.html">Home</a><a href="services.html">Services</a><a href="islamabad.html" aria-current=page>Islamabad</a><a href="rawalpindi.html">Rawalpindi</a><a href="guide.html">Buyer guide</a><a href="calculators.html">Calculators</a><a href="contact.html">Contact</a></nav>
+<p class="small">Information on this site is general guidance, not legal or financial advice. Confirm approval status, ownership, prices and availability before you pay.</p>
+</div></footer>
+<a class="float" href="https://wa.me/923338130903?text=Assalam%20o%20Alaikum%2C%20I%20have%20a%20property%20question." aria-label="Chat on WhatsApp">WhatsApp</a>
+<script src="assets/search-index.js" defer></script>
+<script src="assets/app.js" defer></script>
+</body></html>
+>>>>>>> a003869133a1a333c8d0779e4951ac8d7b9f28a9
