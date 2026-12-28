@@ -1,10 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://YOUR-DOMAIN.com/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://YOUR-DOMAIN.com/about.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://YOUR-DOMAIN.com/mgc.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://YOUR-DOMAIN.com/projects.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://YOUR-DOMAIN.com/investment.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://YOUR-DOMAIN.com/properties.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://YOUR-DOMAIN.com/contact.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://YOUR-DOMAIN.com/project-mgc-jewel.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://YOUR-DOMAIN.com/project-mgc-divine.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://YOUR-DOMAIN.com/project-liberty-terraces.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://YOUR-DOMAIN.com/project-picasso-by-mgc.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://YOUR-DOMAIN.com/project-holiday-inn-suites.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://YOUR-DOMAIN.com/project-mgc-5.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://YOUR-DOMAIN.com/project-fashion-1.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://YOUR-DOMAIN.com/project-el-casa.html</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://YOUR-DOMAIN.com/services.html</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://YOUR-DOMAIN.com/islamabad.html</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://YOUR-DOMAIN.com/rawalpindi.html</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://YOUR-DOMAIN.com/guide.html</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://YOUR-DOMAIN.com/calculators.html</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://YOUR-DOMAIN.com/contact.html</loc><lastmod>2026-12-27</lastmod></url>
 </urlset>
